@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TooShay Solutions × WAIQ Foundations</title>
+<meta name="description" content="12 months without a closed deal. Three working sessions later: 2 mapped processes, 12 SOPs and a business ready to hand to a virtual assistant.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TooShay Solutions × WAIQ Foundations">
+<meta property="og:description" content="12 months without a closed deal. Three sessions later: 2 mapped processes, 12 SOPs, ready for a virtual assistant.">
+<meta property="og:image" content="https://thomastzouridis.github.io/waiq-cases/assets/img/og-tooshay.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0F2A3F; --navy2:#16364D; --panel:#1A3F58;
+  --teal:#2EA9AD; --teal-d:#1E8A8E; --teal-l:#64D2D6; --mint:#BFF1F1;
+  --pale:#E9FBFB; --paper:#F7FCFC; --white:#fff;
+  --ink:#0F2A3F; --muted:#587584; --line:#D5E8EA;
+  --serif:"Fraunces",Georgia,serif; --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+
+/* header */
+.top{background:var(--white);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.top img{height:52px;width:auto}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-d)}
+.top .eyebrow{color:var(--muted)}
+
+/* hero */
+.hero{background:var(--navy);color:var(--white);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-180px;top:-220px;width:640px;height:640px;border-radius:50%;background:radial-gradient(closest-side,rgba(46,169,173,.28),rgba(46,169,173,0));pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:64px;align-items:center;padding-top:72px;padding-bottom:80px}
+.hero .eyebrow{color:var(--teal-l)}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,5.6vw,68px);line-height:1.04;letter-spacing:-.02em;margin:18px 0 24px;text-wrap:balance}
+h1 em{font-style:italic;color:var(--teal-l)}
+.lede{font-size:19px;line-height:1.6;color:#C9DCE4;max-width:560px}
+.lede b{color:var(--white);font-weight:600}
+.who{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);font-size:14px;color:#9DB7C3}
+.who b{display:block;color:var(--white);font-weight:600;font-size:15px}
+
+/* video card */
+.vid{position:relative;border-radius:22px;overflow:hidden;background:#000;aspect-ratio:478/850;box-shadow:0 30px 60px -24px rgba(8,24,37,.55)}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid .play{position:absolute;inset:0;border:0;cursor:pointer;background:linear-gradient(180deg,rgba(15,42,63,0) 45%,rgba(15,42,63,.82) 100%);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:20px;color:#fff;font-family:var(--sans);text-align:left}
+.vid .play .ic{width:58px;height:58px;border-radius:50%;background:var(--teal);display:grid;place-items:center;margin-bottom:12px;transition:transform .2s,background .2s;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.vid .play:hover .ic,.vid .play:focus-visible .ic{transform:scale(1.07);background:var(--teal-l)}
+.vid .play .ic svg{width:20px;height:20px;margin-left:3px;fill:#fff}
+.vid .play .t{font-weight:600;font-size:16px;line-height:1.3}
+.vid .play .d{font-size:13px;color:#C9DCE4;margin-top:2px}
+.vid.on .play{display:none}
+.hero .vid{box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 80px -30px rgba(0,0,0,.7)}
+
+/* stats */
+.stats{background:var(--white);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:34px 24px 32px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat .n{font-family:var(--serif);font-weight:500;font-size:52px;line-height:1;letter-spacing:-.02em;color:var(--navy)}
+.stat .l{font-size:14.5px;color:var(--muted);margin-top:10px;line-height:1.4}
+.stat.hot .n{color:var(--teal-d)}
+
+/* chapters */
+section{padding:96px 0}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:72px;align-items:center}
+.ch.flip{grid-template-columns:300px minmax(0,1fr)}
+.ch.flip .vid{order:-1}
+.num{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--teal-d);display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.num:after{content:"";height:1px;width:56px;background:var(--teal)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.015em;margin-bottom:20px;text-wrap:balance}
+.ch p{color:#34505F;max-width:580px}
+.ch p+p{margin-top:14px}
+blockquote{font-family:var(--serif);font-size:22px;line-height:1.42;font-weight:400;color:var(--navy);border-left:3px solid var(--teal);padding:4px 0 4px 22px;margin-top:28px;max-width:580px}
+blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-size:13.5px;color:var(--muted);margin-top:10px;letter-spacing:.01em}
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;max-width:580px}
+.chips span{font-size:13.5px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--pale);color:#1C5F66;border:1px solid var(--mint)}
+
+/* built */
+.built{background:var(--navy);color:var(--white)}
+.built .num{color:var(--teal-l)}
+.built .ch p{color:#C9DCE4}
+.built blockquote{color:var(--white);border-color:var(--teal-l)}
+.built blockquote cite{color:#9DB7C3}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px}
+.card{background:var(--panel);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:26px 24px 24px}
+.card .k{font-family:var(--serif);font-size:40px;line-height:1;color:var(--teal-l);font-weight:500;letter-spacing:-.02em}
+.card h3{font-size:17px;font-weight:600;margin:14px 0 6px}
+.card p{font-size:14.5px;line-height:1.5;color:#B4CBD6}
+
+/* before / after */
+.ba{margin-top:64px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--white)}
+.ba .row{display:grid;grid-template-columns:1fr 44px 1fr;align-items:center;border-top:1px solid var(--line)}
+.ba .row:first-child{border-top:0;background:var(--pale)}
+.ba .row>div{padding:18px 24px;font-size:16px}
+.ba .row:first-child>div{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:14px;padding-bottom:14px}
+.ba .row:first-child>div:last-child{color:var(--teal-d)}
+.ba .b{color:var(--muted)}
+.ba .a{font-weight:600;color:var(--navy)}
+.ba .ar{padding:0!important;color:var(--teal);font-size:20px;text-align:center}
+
+/* big quote */
+.big{background:linear-gradient(135deg,#1E8A8E 0%,#2EA9AD 55%,#3DBFB6 100%);color:var(--white);padding:88px 0;text-align:center}
+.big q{display:block;quotes:none;font-family:var(--serif);font-weight:500;font-size:clamp(32px,4.8vw,58px);line-height:1.12;letter-spacing:-.02em;max-width:900px;margin:0 auto;text-wrap:balance}
+.big q em{font-style:italic}
+.big span{display:block;margin-top:22px;font-size:15px;font-weight:500;letter-spacing:.02em;color:#E3F8F8}
+
+/* cta */
+.cta{background:var(--navy);color:var(--white);text-align:center;padding:96px 0}
+.cta h2{max-width:760px;margin:14px auto 16px}
+.cta p{color:#C9DCE4;max-width:560px;margin:0 auto 34px}
+.cta .eyebrow{color:var(--teal-l)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:17px 30px;border-radius:999px;transition:background .2s,transform .2s;box-shadow:0 14px 30px -12px rgba(46,169,173,.7)}
+.btn:hover,.btn:focus-visible{background:var(--teal-l);color:var(--navy);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.fine{font-size:13.5px!important;color:#8FAAB7!important;margin:22px auto 0!important}
+
+footer{background:#0B2132;color:#8FAAB7;font-size:13.5px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none;color:#C9DCE4}
+footer a:hover{color:#fff}
+
+:focus-visible{outline:3px solid var(--teal-l);outline-offset:3px}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px;padding-top:52px;padding-bottom:60px}
+  .hero .vid,.ch .vid{width:100%;max-width:320px;margin:0 auto}
+  .stats .wrap{grid-template-columns:1fr 1fr;padding:0}
+  .stat,.stat:first-child{padding:26px 24px;border-left:0;border-top:1px solid var(--line)}
+  .stat:nth-child(even){border-left:1px solid var(--line)}
+  .stat:nth-child(-n+2){border-top:0}
+  .stat .n{font-size:42px}
+  section{padding:68px 0}
+  .ch,.ch.flip{grid-template-columns:1fr;gap:40px}
+  .ch.flip .vid{order:0}
+  .grid{grid-template-columns:1fr 1fr;margin-top:48px}
+  .ba{margin-top:48px}
+}
+@media (max-width:560px){
+  body{font-size:16.5px}
+  .top .wrap{height:64px}.top img{height:42px}
+  .grid{grid-template-columns:1fr}
+  blockquote{font-size:20px}
+  .ba .row{grid-template-columns:1fr}
+  .ba .row:first-child{display:none}
+  .ba .row>div{padding:6px 20px}
+  .ba .row .b{padding-top:18px;font-size:14.5px;text-decoration:line-through;text-decoration-color:#A9C2CC}
+  .ba .row .a{padding-bottom:18px}
+  .ba .ar{display:none}
+  .who{gap:18px 28px}
+  .big{padding:64px 0}.cta{padding:72px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.vid .play .ic{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="https://waiqfoundations.com/" aria-label="WAIQ Foundations"><img src="../../assets/img/logo.png" alt="WAIQ Foundations" width="628" height="459"></a>
+    <span class="eyebrow">Case study</span>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Real estate investment · Greensboro, NC</div>
+      <h1>From zero deals to a system <em>built to scale.</em></h1>
+      <p class="lede">Shaylene Tootle ran 37 rental properties out of her head and went <b>12 months without closing a deal.</b> Three working sessions with WAIQ Foundations turned her know-how into a documented operating system that is ready to hand to a virtual assistant.</p>
+      <div class="who">
+        <div><b>Shaylene Tootle</b>Founder, TooShay Solutions, LLC</div>
+        <div><b>Investing since 2014</b>Rentals and flip projects</div>
+        <div><b>WAIQ team</b>Erin and Colleen</div>
+      </div>
+    </div>
+    <div class="vid" data-vid>
+      <video playsinline preload="none" controlslist="nodownload" poster="../../assets/img/poster-full.jpg" src="../../assets/video/full.mp4"></video>
+      <button class="play" type="button" aria-label="Play the full story, 2 minutes 23 seconds">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+        <span class="t">Watch Shaylene tell the full story</span>
+        <span class="d">2:23</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><div class="n">37</div><div class="l">rental properties in the portfolio</div></div>
+    <div class="stat"><div class="n">60</div><div class="l">tenants, managed by one person</div></div>
+    <div class="stat"><div class="n">7</div><div class="l">lead sources, tracked from memory</div></div>
+    <div class="stat hot"><div class="n">12</div><div class="l">months without a closed deal</div></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap ch">
+    <div>
+      <div class="num">01 The starting point</div>
+      <h2>A business that lived in one person's head.</h2>
+      <p>Shaylene was the only employee of TooShay Solutions. Leads came in from seven directions and ended up on scattered pieces of paper. Nothing was written down, so nothing could be handed to anyone else.</p>
+      <p>Six weeks earlier she had bought a CRM. It was paid for and still not configured.</p>
+      <div class="chips"><span>Driving for dollars</span><span>Pre-foreclosures</span><span>Expired MLS listings</span><span>Delinquent tax lists</span><span>Wholesaler networks</span><span>FSBO</span><span>Website</span></div>
+      <blockquote>“There were zero documented processes. I had no real way to hand off anything to a virtual assistant.”<cite>Shaylene Tootle</cite></blockquote>
+    </div>
+    <div class="vid" data-vid>
+      <video playsinline preload="none" controlslist="nodownload" poster="../../assets/img/poster-01.jpg" src="../../assets/video/01.mp4"></video>
+      <button class="play" type="button" aria-label="Play clip: Running out of my head, 23 seconds">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+        <span class="t">“Basically running out of my head”</span><span class="d">0:23</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap ch flip">
+    <div>
+      <div class="num">02 The cost</div>
+      <h2>Buried in admin. Twelve months, no deal.</h2>
+      <p>The problem was never knowledge. After more than a decade in real estate, Shaylene knew exactly how to find, analyze and close a deal. She was chasing leads and doing admin instead, with nothing underneath to carry the load.</p>
+      <blockquote>“I actually went 12 months without closing a deal. Not because I didn't know what to do, but because there was no system to support the business or myself.”<cite>Shaylene Tootle</cite></blockquote>
+    </div>
+    <div class="vid" data-vid>
+      <video playsinline preload="none" controlslist="nodownload" poster="../../assets/img/poster-02.jpg" src="../../assets/video/02.mp4"></video>
+      <button class="play" type="button" aria-label="Play clip: 12 months without a deal, 15 seconds">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+        <span class="t">“12 months without closing a deal”</span><span class="d">0:15</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="built">
+  <div class="wrap">
+    <div class="ch">
+      <div>
+        <div class="num">03 What WAIQ built</div>
+        <h2>Three working sessions. One operating system.</h2>
+        <p>Erin and Colleen pulled the whole business out of Shaylene's head and put it on paper: every step from the moment a lead comes in to the day a deal is funded, with written instructions someone else can follow.</p>
+        <blockquote>“They pulled everything out of my brain and turned it into an actual operating system. It was beautiful.”<cite>Shaylene Tootle</cite></blockquote>
+      </div>
+      <div class="vid" data-vid>
+        <video playsinline preload="none" controlslist="nodownload" poster="../../assets/img/poster-03.jpg" src="../../assets/video/03.mp4"></video>
+        <button class="play" type="button" aria-label="Play clip: An actual operating system, 32 seconds">
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+          <span class="t">“An actual operating system”</span><span class="d">0:32</span>
+        </button>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="k">2</div><h3>Process maps</h3><p>Lead intake across all seven sources, and the sales process from first seller contact through comp analysis, offer, contract and funding.</p></div>
+      <div class="card"><div class="k">12</div><h3>Standard operating procedures</h3><p>Step by step instructions for work that had never been written down or explained to another person.</p></div>
+      <div class="card"><div class="k">10</div><h3>Mission Critical Processes</h3><p>The Jump Start Set: the core processes of the business, defined and ready to run.</p></div>
+      <div class="card"><div class="k">1</div><h3>Clear role split</h3><p>What the virtual assistant owns and what stays with Shaylene, decided before anyone is hired.</p></div>
+      <div class="card"><div class="k">1</div><h3>CRM action plan</h3><p>A plan to bring the CRM she already paid for into daily use, built on the mapped workflow.</p></div>
+      <div class="card"><div class="k">3</div><h3>Working sessions</h3><p>That is all it took to get from scattered notes to a documented business.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="ch flip">
+      <div>
+        <div class="num">04 The result</div>
+        <h2>Ready to hand off. Free to do deals again.</h2>
+        <p>When a lead shows up now, there is a workflow for it. An assistant can plug straight into the system, the repetitive work leaves Shaylene's plate and she is back on acquisitions, growing the portfolio toward her goal of $50,000 a month in passive income.</p>
+        <blockquote>“It means nothing falls through the cracks now. I can focus on acquisitions again.”<cite>Shaylene Tootle</cite></blockquote>
+      </div>
+      <div class="vid" data-vid>
+        <video playsinline preload="none" controlslist="nodownload" poster="../../assets/img/poster-04.jpg" src="../../assets/video/04.mp4"></video>
+        <button class="play" type="button" aria-label="Play clip: Nothing falls through the cracks, 26 seconds">
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+          <span class="t">“Nothing falls through the cracks”</span><span class="d">0:26</span>
+        </button>
+      </div>
+    </div>
+    <div class="ba" role="table" aria-label="Before and after WAIQ Foundations">
+      <div class="row" role="row"><div role="columnheader">Before</div><div class="ar"></div><div role="columnheader">After three sessions</div></div>
+      <div class="row" role="row"><div class="b" role="cell">Leads on scattered paper and memory</div><div class="ar" aria-hidden="true">→</div><div class="a" role="cell">One mapped intake process for all 7 sources</div></div>
+      <div class="row" role="row"><div class="b" role="cell">Zero documented processes</div><div class="ar" aria-hidden="true">→</div><div class="a" role="cell">12 SOPs, written start to finish</div></div>
+      <div class="row" role="row"><div class="b" role="cell">A paid CRM, never configured</div><div class="ar" aria-hidden="true">→</div><div class="a" role="cell">An action plan to put it to work</div></div>
+      <div class="row" role="row"><div class="b" role="cell">Nothing to hand to an assistant</div><div class="ar" aria-hidden="true">→</div><div class="a" role="cell">A defined role, ready to delegate</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="big">
+  <div class="wrap">
+    <q>“I feel really <em>hopeful</em> instead of overwhelmed.”</q>
+    <span>Shaylene Tootle, Founder, TooShay Solutions</span>
+  </div>
+</div>
+
+<section class="alt">
+  <div class="wrap ch">
+    <div>
+      <div class="num">05 In her words</div>
+      <h2>“They took me from chaos to clarity.”</h2>
+      <p>Shaylene's advice to any real estate investor or small business owner who runs everything on instinct, sticky notes and late nights:</p>
+      <blockquote>“If you're on the fence, just do it. Your future self will thank you.”<cite>Shaylene Tootle</cite></blockquote>
+    </div>
+    <div class="vid" data-vid>
+      <video playsinline preload="none" controlslist="nodownload" poster="../../assets/img/poster-05.jpg" src="../../assets/video/05.mp4"></video>
+      <button class="play" type="button" aria-label="Play clip: Chaos to clarity, 30 seconds">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+        <span class="t">“I 100% recommend working with them”</span><span class="d">0:30</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <div class="eyebrow">Your business next</div>
+    <h2>Get your business out of your head.</h2>
+    <p>In one free call we look at where your business depends on you and which Mission Critical Processes to document first.</p>
+    <a class="btn" href="https://api.leadconnectorhq.com/widget/bookings/waiqcalendar" target="_blank" rel="noopener">Book a Free Strategy Call <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>WAIQ Foundations · Where AI meets IQ</span>
+    <a href="https://waiqfoundations.com/">waiqfoundations.com</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('[data-vid]'));
+  cards.forEach(function(c){
+    var v=c.querySelector('video'),b=c.querySelector('.play');
+    b.addEventListener('click',function(){
+      c.classList.add('on');v.controls=true;
+      var p=v.play();if(p&&p.catch)p.catch(function(){});
+    });
+    v.addEventListener('play',function(){
+      cards.forEach(function(o){var ov=o.querySelector('video');if(ov!==v&&!ov.paused)ov.pause();});
+    });
+    v.addEventListener('ended',function(){v.controls=false;c.classList.remove('on');v.load();});
+  });
+})();
+</script>
+</body>
+</html>
